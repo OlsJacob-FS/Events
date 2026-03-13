@@ -1,0 +1,14 @@
+/Users/jakeo/Documents/Events/obj/Debug/net10.0/Events.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jakeo/Documents/Events/obj/Debug/net10.0/Events.AssemblyInfoInputs.cache
+/Users/jakeo/Documents/Events/obj/Debug/net10.0/Events.AssemblyInfo.cs
+/Users/jakeo/Documents/Events/obj/Debug/net10.0/Events.csproj.CoreCompileInputs.cache
+/Users/jakeo/Documents/Events/bin/Debug/net10.0/Events
+/Users/jakeo/Documents/Events/bin/Debug/net10.0/Events.deps.json
+/Users/jakeo/Documents/Events/bin/Debug/net10.0/Events.runtimeconfig.json
+/Users/jakeo/Documents/Events/bin/Debug/net10.0/Events.dll
+/Users/jakeo/Documents/Events/bin/Debug/net10.0/Events.pdb
+/Users/jakeo/Documents/Events/obj/Debug/net10.0/Events.dll
+/Users/jakeo/Documents/Events/obj/Debug/net10.0/refint/Events.dll
+/Users/jakeo/Documents/Events/obj/Debug/net10.0/Events.pdb
+/Users/jakeo/Documents/Events/obj/Debug/net10.0/Events.genruntimeconfig.cache
+/Users/jakeo/Documents/Events/obj/Debug/net10.0/ref/Events.dll
